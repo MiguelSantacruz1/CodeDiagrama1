@@ -19,6 +19,7 @@ class Person {
         this.address = address;
     }
 
+    @override
     public String toString() {
         return "Person[name=" + name + ", address=" + address + "]";
     }
